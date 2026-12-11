@@ -2,9 +2,9 @@ cask "fpc@dev" do
   arch arm: "aarch64", intel: "x86_64"
   fpc_compiler = on_arch_conditional arm: "ppca64", intel: "ppcx64"
 
-  version "3.3.1,g3e0598cefa"
-  sha256 arm:   "ac03983a6225297d9b8eca0a3b64245a0e1450600d1c1adca8be62e4a03b644e",
-         intel: "dad6502e8ce37c24316d28f066bc0b829c58546fa6cdaba25588add92f683854"
+  version "3.3.1,g8e90d42123"
+  sha256 arm:   "05854879a1a54f87fbbd9780b8e927ac99e3de1abd082a2f0c60e1227760df45",
+         intel: "e91967a306224ecd3033612913ca9ec207ef7ce4bf40d0d4c88e856ae10b5921"
 
   url "https://github.com/viking1304/fpc-trunk/releases/download/v#{version.csv.first}-#{version.csv.second}/fpc-#{version.csv.first}-#{version.csv.second}-#{arch}-macosx.dmg"
   name "Free Pascal Compiler (trunk)"
